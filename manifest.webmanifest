@@ -1,0 +1,1 @@
+{"name":"Ondina","short_name":"Ondina","description":"Mando ligero para tu música","lang":"es","start_url":"./","scope":"./","display":"standalone","background_color":"#14172b","theme_color":"#14172b","icons":[{"src":"icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},{"src":"icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}]}
